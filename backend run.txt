@@ -1,0 +1,16 @@
+# Navigate to the backend directory
+cd "/media/vishnu/New Volume/Antigravity/Spark_fund/Spark_fund/backend"
+
+# Create a virtual environment (if not already created)
+python -m venv venv
+
+# Activate the virtual environment
+source venv/bin/activate
+.\venv\Scripts\Activate.ps1
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the server
+python run.py
+$PWD; python .\run.py
